@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cairo, sans-serif;
+}
+
+body {
+    direction: rtl;
+    background-image: url("https://th.bing.com/th/id/OIP.9xnUyowxrJSb81AP4llPmgHaEo?w=252&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 30px;
+
+}
+
+h1 {
+    text-align: center;
+    margin: 35px 0;
+    color: #ff3e0ee4;
+}
+
+
+#search {
+    background: #772f08;
+    display: block;
+    margin: auto;
+    width: 70%;
+    max-width: 500px;
+    padding: 15px;
+    border-radius: 30px;
+    border: 1px solid #fc450e;
+}
+
+button {
+    background: #772f08;
+    display: block;
+    margin: auto;
+    width: 30%;
+    max-width: 500px;
+    padding: 15px;
+    border-radius: 30px;
+    border: 1px solid #fc450e;
+}
+
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.box {
+    background: rgb(110, 46, 4);
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #ddd;
+}
+
+
+
+.summary-box {
+    background: rgb(110, 46, 4);
+    width: 85%;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #ddd;
+    line-height: 2;
+    text-align: left;
+}
+
+
+
+table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background: rgb(110, 46, 4);
+    box-shadow: 0 4px 15px #ddd;
+    overflow: auto;
+    border-radius: 15px;
+    text-align: left;
+}
+
+th {
+    background: #a24f07;
+    color: white;
+    padding: 16px;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+tr:hover {
+    background: #f2f5ff;
+
+}
+
+
+
+.book {
+    background: rgb(114, 43, 1);
+    width: 80%;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px #fafafa;
+    transition: .3s;
+}
+
+.book:hover {
+    transform: translateY(-6px);
+}
+
+.book h2 {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.book p {
+    line-height: 1.8;
+    text-align: left;
+    color: #555;
+}
+
+.book-style {
+    background: #e59363;
+    color: #772f08;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+
+
+footer {
+    margin-top: 60px;
+    text-align: center;
+    color: #666;
+}
+
+
+
+
+
+@media(max-width:768px) {
+
+    #search {
+        width: 95%;
+    }
+
+    .book {
+        width: 95%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .stats {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
